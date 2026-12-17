@@ -1,0 +1,245 @@
+/* styling for the body */
+body {
+    /* no margin */
+    margin: 0;
+    /* set the font */
+    font-family: Verdana, sans-serif;
+    /* set the background color */
+    background: #1a1a2e;
+    /* set the text color */
+    color: white;
+}
+/* styling for headers */
+header {
+    /* black background */
+    background: #16213e;
+    /* add padding */
+    padding: 15px 20px;
+    /* prevent overflow */
+    overflow: hidden;
+}
+/* styling for the logo */
+.logo {
+    /* float to the left */
+    float: left;
+    /* change the text size */
+    font-size: 22px;
+    /* set it to bold */
+    font-weight: bold;
+    /* text color to white */
+    color: white;
+}
+/* styling for the logo span */
+.logo span {
+    /* change the text color to orange */
+    color: orange;
+}
+/* styling for the nav */
+nav {
+    /* float to the right */
+    float: right;
+    /* add margin to the top */
+    margin-top: 4px;
+}
+/* styling for the nav links */
+nav a {
+    /* text color to white */
+    color: white;
+    /* add margin to the left */
+    margin-left: 15px;
+}
+/* styling for the active nav link */
+nav a.active {
+    /* change the text color to orange */
+    color: orange;
+}
+/* styling for the main content */
+main {
+    /* set the width */
+    width: 900px;
+    /* set the maximum width */
+    max-width: 95%;
+    /* center the content */
+    margin: 0 auto;
+    /* add padding */
+    padding: 20px;
+}
+/* styling for the hero bannner section */
+.hero {
+    /* center the text */
+    text-align: center;
+    /* add padding */
+    padding: 40px;
+    /* add margin to the bottom */
+    margin-bottom: 30px;
+    /* set the background color */
+    background: #0f3460;
+    /* add a colored border */
+    border: 2px solid orange;
+}
+/* styling for the call-to-action button */
+.button,
+button {
+    /* display as an inline block */
+    display: inline-block;
+    /* set the background color */
+    background: orange;
+    /* set the text color */
+    color: black;
+    /* add padding */
+    padding: 10px 20px;
+    /* add a border */
+    border: 1px solid black;
+    /* remove underline from links */
+    text-decoration: none;
+    /* set the cursor to a pointer */
+    cursor: pointer;
+    /* set the font family */
+    font-family: Verdana, sans-serif;
+}
+/* styling for the grid */
+.grid {
+    /* display as a grid */
+    display: grid;
+    /* create 3 same sizecolumns */
+    grid-template-columns: repeat(3, 1fr);
+    /* add a gap between columns */
+    gap: 15px;
+}
+/* styling for the card */
+.card {
+    /* set the background color */
+    background: #16213e;
+    /* add a border */
+    border: 1px solid #555;
+    /* add padding */
+    padding: 10px;
+}
+/* styling for the cover image */
+.cover {
+    /* set the height */
+    height: 100px;
+    /* set the line height */
+    line-height: 100px;
+    /* center the text */
+    text-align: center;
+    /* set the font size */
+    font-size: 36px;
+    /* set the background color */
+    background: #0f3460;
+}
+/* styling for the card content */
+.card h3 {
+    /* set the margin */
+    margin: 10px 0 5px;
+}
+/* styling for the card paragraph */
+.card p {
+    /* set the margin */
+    margin: 5px 0;
+}
+/* styling for the price */
+.card .price {
+    /* set the text color to orange */
+    color: orange;
+}
+/* styling for the catalog */
+.catalog {
+    /* display as a grid */
+    display: grid;
+    /* create 2 columns */
+    grid-template-columns: 200px 1fr;
+    /* add a gap between columns */
+    gap: 20px;
+    /* align items to the start */
+    align-items: start;
+}
+/* styling for the filters and panel */
+.filters,
+.panel {
+    /* set the background color */
+    background: #16213e;
+    /* add a border */
+    border: 1px solid #555;
+    /* add padding */
+    padding: 15px;
+}
+/* styling for the panel */
+.panel {
+    /* set the width */
+    width: 500px;
+    /* set the maximum width */
+    max-width: 100%;
+    /* center the element */
+    margin: 0 auto;
+}
+/* styling for the filters */
+.filters h2 {
+    /* set the margin to 0 */
+    margin-top: 0;
+}
+/* styling for the label */
+label {
+    /* display as a block element */
+    display: block;
+    /* set the margin */
+    margin-top: 10px;
+}
+/* styling for input fields */
+input,
+select,
+textarea {
+    /* set the width to 100% */
+    width: 100%;
+    /* set the box sizing */
+    box-sizing: border-box;
+    /* set the margin */
+    margin-top: 5px;
+    /* set the padding */
+    padding: 6px;
+}
+/* styling for the BPM container */
+.bpm {
+    /* display as a flex container */
+    display: flex;
+    /* add a gap between items */
+    gap: 5px;
+}
+/* styling for the filter and form buttons */
+.filters button,
+form button {
+    /* set the width to 100% */
+    width: 100%;
+    /* set the margin */
+    margin-top: 15px;
+}
+/* styling for the error message */
+#error {
+    /* set the text color to red */
+    color: red;
+}
+/* styling for the success message */
+.success {
+    /* set the text color to light green */
+    color: lightgreen;
+}
+/* styling for the footer */
+footer {
+    /* set the text alignment */
+    text-align: center;
+    /* set the padding */
+    padding: 15px;
+    /* set the margin */
+    margin-top: 30px;
+    /* set the background color */
+    background: #16213e;
+}
+/* styling for the responsive design */
+@media (max-width: 700px) {
+    /* stack the catalog and grid items */
+    .catalog,
+    .grid {
+        /* set the grid template columns to 1fr */
+        grid-template-columns: 1fr;
+    }
+}
